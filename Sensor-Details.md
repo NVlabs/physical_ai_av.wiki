@@ -44,6 +44,8 @@ This extended temporal window is provided to support tasks that require:
 - Modeling historical context (e.g., "Where was the vehicle 5 seconds ago?")
 - Predicting future routing intent (e.g., "Where is the vehicle heading in the next minute?")
 
+For more details, please refer to [Egomotion and Motion Compensation](https://github.com/NVlabs/physical_ai_av/wiki/Egomotion-and-Motion-Compensation).
+
 ---
 ## Camera Data
 
