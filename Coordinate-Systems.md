@@ -1,14 +1,6 @@
 # Overview of Coordinate Frames
 
-In autonomous vehicle perception, measurements can flow through multiple coordinate frames:
-
-```
-Sensor Frame → Rig Frame → Anchor Frame
-    ↑              ↑             ↑
- Raw sensor   Vehicle body    World
- measurement   coordinate     coordinate
-  of sensor    of vehicle
-```
+In autonomous vehicle perception, measurements can flow through multiple coordinate frames. 
 
 ## Rig Frame (Vehicle Coordinate System)
 <img width="998" height="261" alt="Screenshot 2025-10-31 at 10 29 17 AM" src="https://github.com/user-attachments/assets/03fcbf3e-e049-48ff-83cd-a54ddf202ff5" />
