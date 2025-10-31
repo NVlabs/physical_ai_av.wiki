@@ -14,7 +14,7 @@ This documentation describes the data format used in the [PhysicalAI-Autonomous-
 
 ## Dataset Chunking
 
-The [PhysicalAI-Autonomous-Vehicles dataset] (https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles) repository is organized by sensor into folders, containing subfolders for each sensor on the vehicle rig (camera, lidar, and radar). Besides the sensor folders, there are additional folders for the vehicle's egomotion and machine labels. Each folder contains data corresponding to over 300,000 clips that can each be identified by the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) in the corresponding file name.
+The [PhysicalAI-Autonomous-Vehicles](https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles) dataset is organized by sensor into folders, containing subfolders for each sensor on the vehicle rig (camera, lidar, and radar). Besides the sensor folders, there are additional folders for the vehicle's egomotion and machine labels. Each folder contains data corresponding to over 300,000 clips that can each be identified by the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) in the corresponding file name.
 
 **Chunking for Efficiency:**
 - To better organize the data efficiently on HuggingFace and provide modularity for users, we perform chunking of several clips into shared files
