@@ -110,7 +110,7 @@ Camera intrinsics are provided in `calibration/camera_intrinsics/` per clip:
 ```
 
 # Coordinate System Conventions 
-## Camera
+## Camera: OpenCV coordinates
 
 **Coordinate System:**
 - Uses [OpenCV camera coordinates](https://docs.opencv.org/4.x/d9/d0c/group__calib3d.html)
