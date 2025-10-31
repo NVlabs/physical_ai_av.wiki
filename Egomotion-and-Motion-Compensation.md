@@ -1,6 +1,6 @@
 ## Egomotion Data
 
-Vehicle egomotion (pose trajectory) is provided in `labels/egomotion/` in an anchor frame:
+Vehicle egomotion (pose trajectory) is provided in `labels/egomotion/` in an [anchor frame](https://github.com/NVlabs/physical_ai_av/wiki/Coordinate-Systems):
 - The anchor frame is aligned with the vehicle's rig frame at the start of the clip (0 yaw at t=0)
 - This provides a consistent reference frame for tracking vehicle motion throughout the clip
 - Egomotion includes the vehicle's position, orientation, velocity, acceleration, and curvature over time
@@ -44,7 +44,16 @@ labels/egomotion/egomotion.chunk_XXXX.zip
 ```
 ## The Egomotion Problem
 
-While sensors scan the environment, the vehicle is moving. Without motion compensation:
+While sensors scan the environment, the vehicle is moving:
+| Time t=0ms | Time t=100ms |
+|------------|--------------|
+| `[Sensor]` | `[Sensor]` |
+| `*scan*` | `*scan complete*` |
+| Point A | Point A (moved!) |
+
+**Arrow**: `----->` (sensor scanning progress) 
+
+Without motion compensation:
 - Points captured at different times are in different reference frames
 - Moving objects appear smeared/distorted
 - Static world appears distorted due to ego-motion
