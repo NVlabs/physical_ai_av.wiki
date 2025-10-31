@@ -44,16 +44,7 @@ labels/egomotion/egomotion.chunk_XXXX.zip
 ```
 ## The Egomotion Problem
 
-While sensors scan the environment, the vehicle is moving:
-| Time t=0ms | Time t=100ms |
-|------------|--------------|
-| `[Sensor]` | `[Sensor]` |
-| `*scan*` | `*scan complete*` |
-| Point A | Point A (moved!) |
-
-**Arrow**: `----->` (sensor scanning progress) 
-
-Without motion compensation:
+While sensors scan the environment, the vehicle is moving. Without motion compensation:
 - Points captured at different times are in different reference frames
 - Moving objects appear smeared/distorted
 - Static world appears distorted due to ego-motion
